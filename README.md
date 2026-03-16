@@ -1,5 +1,6 @@
 # DevPulse
 
+![DevPulse Banner](public/banner.png)
 A personal API health dashboard that monitors your side project endpoints, tracks latency and response health, and alerts you when something breaks — with a public status page you can share with anyone.
 
 Built in a weekend. Ships on Sunday.
@@ -211,6 +212,26 @@ No login required. Shows all endpoints, health state, last 10 ping sparklines, u
 
 ---
 
+## Screenshots
+
+### Landing
+
+![Landing](public/banner.png)
+
+### Features
+
+![Features](public/feature.png)
+
+### Dashboard
+
+![Dashboard](public/dashboard.png)
+
+### Endpoint detail
+
+![Endpoint detail](public/endpoint.png)
+
+---
+
 ## What's next
 
 - [ ] Email alerts via Resend (stubs already in place)
@@ -219,4 +240,3 @@ No login required. Shows all endpoints, health state, last 10 ping sparklines, u
 - [ ] Webhook alerts (Slack, Discord)
 - [ ] Response body assertions
 - [ ] SSL certificate expiry monitoring
-
