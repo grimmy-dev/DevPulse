@@ -122,8 +122,9 @@
   }
   body {
     @apply bg-background text-foreground;
+  font-family: var(--font-jetbrains-mono);
   }
   html {
-    @apply font-sans;
+    @apply font-mono;
   }
 }
